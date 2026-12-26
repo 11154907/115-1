@@ -33,7 +33,7 @@ Windows PowerShell：
 ```powershell
 py -3.14 -m venv .venv
 .\.venv\Scripts\Activate.ps1
-python -m pip install -r requirements.txt
+python -m pip install -r ..\requirements.txt
 Copy-Item .env.example .env
 ```
 
@@ -42,7 +42,7 @@ macOS / Linux：
 ```bash
 python3.14 -m venv .venv
 source .venv/bin/activate
-python -m pip install -r requirements.txt
+python -m pip install -r ../requirements.txt
 cp .env.example .env
 ```
 
@@ -137,7 +137,7 @@ OPENAI_MODEL = "gpt-5.4-mini"
 ## 8. 專案檔案
 
 - `app.py`：Streamlit 主程式與 JSON Schema。
-- `requirements.txt`：Python 套件版本。
+- `../requirements.txt`（repository 根目錄）：Python 套件版本。不放在本資料夾，因為資料夾名稱有空格，Streamlit Community Cloud 會讀錯路徑而安裝失敗。
 - `.env.example`：本機金鑰設定範例，不含真實金鑰。
 - `.streamlit/secrets.example.toml`：雲端 Secrets 格式範例。
 - `sample_data/sample_notes.txt`：可用於測試的虛構課堂筆記。
