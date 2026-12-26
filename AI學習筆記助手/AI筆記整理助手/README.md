@@ -1,4 +1,4 @@
-# AI 學習筆記整理助手（老師 JSON Schema Starter 改造版）
+# AI 學習筆記整理助手
 
 ## 1. 專題目的
 
@@ -19,16 +19,6 @@
   - `missing_information`：資訊不足或待補充項目
 
 模型只能依照輸入原文整理，不得自行補造未提供的事實。原文不足時，應在 `missing_information` 說明，並允許清單為空。
-
-## 3. 老師雛型改造說明
-
-本專題以老師提供的 `week08_midterm_simple_starter` 為基礎，保留其主要程式流程與檢查方式，完成 A／B／C 三個個人設計區：
-
-- **A｜APP_TITLE、INSTRUCTIONS：** 設定「AI 學習筆記整理助手」名稱，以及忠於原文、繁體中文、資訊不足處理等任務規則。
-- **B｜SCHEMA：** 定義五個欄位，使用 `string` 與 `array of string`，所有欄位列入 `required`，並設定 `additionalProperties: false`。
-- **C｜FIELD_LABELS：** 將 Schema 欄位對應成使用者看得懂的繁體中文標籤。
-
-保留老師雛型中的 `read_setting()`、`check_result()`、API 開關、輸入檢查、Structured Outputs 呼叫、拒答／未完成檢查、成功後才保存與顯示等設計。
 
 ## 4. 安裝與本機啟動
 

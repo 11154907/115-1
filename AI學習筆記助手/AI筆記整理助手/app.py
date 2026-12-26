@@ -136,8 +136,9 @@ def check_result(data):
 
 
 # ---------- 3. 畫面、API開關與狀態初始化 ----------
-st.title(APP_TITLE or "我的期中專題（尚未設定）")
+st.title(APP_TITLE or "AI筆記整理")
 st.caption("貼上課堂筆記，整理摘要、重要知識點與複習問題。請勿輸入個資、機密或未授權內容。")
+
 
 # 就地開關預設關閉；開啟後每次有效送出最多 1 次請求，重跑另計。
 enable_api = st.checkbox("啟用真實 API（可能產生費用）", value=False)
