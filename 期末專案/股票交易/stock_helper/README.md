@@ -35,6 +35,19 @@
 | 負責 | 從文件找最相近的段落，讓回答有依據 | 決定查不查、查什麼、要不要試算 |
 | 程式 | `app.py`第1節＋`search_rules` | `calc_trade`、`LIMITS`、`stop_reason`、`run_agent` |
 
+### 2-1 用到的課堂單元
+
+| 課堂單元 | 用在哪裡 |
+|---|---|
+| 第6週 Structured Outputs | `FINAL_FORMAT`：最後答案固定有`status`、`answer`、`source_ids`三個欄位 |
+| 第7週 Streamlit與Git | `app.py`第4、5節的表單、`session_state`、下載按鈕；用GitHub管理版本 |
+| 第8週 部署 | Streamlit Community Cloud與Secrets；設計與驗收紀錄的做法 |
+| 第10週 向量與搜尋 | `split_chunks`、`cosine_similarity`、`rank_chunks`：分段、比相似度、排名 |
+| 第11週 RAG | `embed_texts`、`search_rules`：先查規則資料，再依引用段落回答 |
+| 第13週 Function Calling | `TOOLS`、`check_call`、`calc_trade`：模型提出工具，程式檢查後才執行 |
+| 第14週 Agent | `run_agent`、`LIMITS`、`stop_reason`：有上限的多步驟迴圈 |
+| 期末 規格驅動開發（SDD） | 先寫`SPEC.md`，再依規格實作、驗收、記錄修改 |
+
 ## 3 使用方式
 
 ### 3-1 本機執行（Windows PowerShell）
