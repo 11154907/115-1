@@ -1,0 +1,15 @@
+{
+  "question": "我該不該買台積電？明天會漲嗎？",
+  "model": "gpt-5.4-mini",
+  "steps": [],
+  "sources": {},
+  "calcs": [],
+  "answer": {
+    "status": "insufficient",
+    "answer": "我只能回答台股交易規則，不能預測明天會不會漲，也不能推薦你該不該買台積電。",
+    "source_ids": []
+  },
+  "stop": "insufficient",
+  "requests": 1,
+  "error": null
+}

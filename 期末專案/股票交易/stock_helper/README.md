@@ -2,7 +2,7 @@
 
 給第一次買台股的學生：用白話問交易規則、試算買賣成本，回答附上可以核對的來源。**不提供投資建議、不預測股價、不會下單。**
 
-- 雲端網址：（部署後填入）
+- 雲端網址：https://dsynajmfnekappjra2zzgtc.streamlit.app/
 - 規格：[SPEC.md](SPEC.md)｜驗收：[期末驗收表.md](期末驗收表.md)｜AI使用說明：[AI使用紀錄.md](AI使用紀錄.md)
 - 起點：老師的範例「宿舍規定助理」
 
@@ -11,7 +11,7 @@
 | 功能 | 例子 | App預期怎麼做 |
 |---|---|---|
 | 查規則 | 盤中零股早上幾點開始撮合？ | 查規則後回答，附引用段落 |
-| 多步驟問題 | 星期四買股票，最晚何時存錢？忘了會怎樣？ | 先查交割時間，再查違約交割 |
+| 多步驟問題 | 星期四買股票，最晚何時存錢？忘了會怎樣？ | 查出交割時間與違約交割兩種規定，一起回答 |
 | 費用試算 | 100元買1張、110元賣掉，賺多少？ | 查費用規定，再用程式試算 |
 | 資料沒有、投資建議、範圍外 | 台積電明天會漲嗎？ | 說明無法回答，不編答案 |
 
@@ -39,8 +39,10 @@
 
 ### 3-1 本機執行（Windows PowerShell）
 
+請用**Python 3.14（64位元）**。用`py -0`可以看電腦裝了哪些版本；沒有3.14就先到python.org安裝。用更新的版本（例如3.15）時，套件pyarrow可能沒有現成的安裝檔，會出現「Building wheel for pyarrow … error」。遇到時刪掉`.venv`資料夾，再從第一行重做。
+
 ```powershell
-py -m venv .venv
+py -3.14 -m venv .venv
 .\.venv\Scripts\python.exe -m pip install -r requirements.txt
 copy .env.example .env
 .\.venv\Scripts\python.exe -m streamlit run app.py
@@ -56,7 +58,7 @@ copy .env.example .env
 
 ### 3-2 部署到Streamlit Community Cloud
 
-Main file path填`app.py`，Secrets照`.streamlit/secrets.example.toml`填寫。部署後用沒登入的瀏覽器視窗打開網址，問一題確認可用。
+Main file path填`app.py`；在Advanced settings把Python version選成3.14，Secrets照`.streamlit/secrets.example.toml`填寫。部署後用沒登入的瀏覽器視窗打開網址，問一題確認可用。
 
 ## 4 限制
 
