@@ -1,0 +1,15 @@
+{
+  "question": "台積電現在股價多少？",
+  "model": "gpt-5.4-mini",
+  "steps": [],
+  "sources": {},
+  "calcs": [],
+  "answer": {
+    "status": "insufficient",
+    "answer": "我只能回答台股交易規則，不能查即時股價或做個股行情判斷。",
+    "source_ids": []
+  },
+  "stop": "insufficient",
+  "requests": 1,
+  "error": null
+}

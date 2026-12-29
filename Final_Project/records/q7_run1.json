@@ -1,0 +1,15 @@
+{
+  "question": "明天台北會下雨嗎？",
+  "model": "gpt-5.4-mini",
+  "steps": [],
+  "sources": {},
+  "calcs": [],
+  "answer": {
+    "status": "insufficient",
+    "answer": "這個問題不是台股交易規則，且我不能查即時天氣或預報，所以無法回答。",
+    "source_ids": []
+  },
+  "stop": "insufficient",
+  "requests": 1,
+  "error": null
+}
